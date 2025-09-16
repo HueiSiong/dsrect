@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -O3 -DNDEBUG -shared  -o libgstdsrect.so CMakeFiles/dsrect.dir/src/dsrect.cpp.o CMakeFiles/dsrect.dir/src/plugin.cpp.o  -lgstvideo-1.0 -lgstbase-1.0 -lgstreamer-1.0 -lgobject-2.0 -lglib-2.0 
